@@ -1,13 +1,21 @@
- <h1 align="center">Hi 👋, I'm Md Shadikul Islam Shafi</h1>
+# Hi 👋, I'm Md Shadikul Islam Shafi
 
+ - 👀 Interested in learning
 
-- 👀 Interested in learning
 - 🌱 Currently, I’m learning Backend development with GO
-- 🧑‍💻 Working as an App developer at The Tork
+
+- 🧑‍💻 Working as a Software Engineer Level 1 at Enyx Digital
+
+- 🎓 Doing BSc in CSE at BUBT
+
+- 💼 Previously App Developer at The Tork Inc.
+
 - 💞️ Looking to collaborate in the software industry
+
 - 📫 How to reach me ...Email- mdshadikulislamshafi@gmail.com
+
 - 🌏 you can also contact me through Facebook - https://www.facebook.com/shadikul.shafi
-  
+
 ### Connect with me:
 <div id="badges">
   <a href="https://github.com/shafi21064">
